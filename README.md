@@ -1,40 +1,27 @@
-# Welcome To My Git Hub 👨🏾‍💻🚀
+# Pedro Vitor Augusto de Jesus
 
-## What's up ? 👋🏿
+**Software Engineer (Python) | SRE** · Brasília, Brazil
 
-<p>
-My name is Pedro Vitor. I hold a Bachelor's in Software Engineering from UnB (University of Brasília) and I am currently pursuing a Master's degree in Applied Computing at UnB.
-I have been working with programming since 2019, and here's a bit about me:
+Software Engineering graduate (UnB) and Applied Computing M.Sc. student (UnB). I work at Banco do Brasil as a software engineer, providing SRE consulting and building an agentic architecture, based on Python microservices, that supports the construction of reliable software.
 
-- 🔬 Looking for knowledge in AI, web development, Software Observability, SRE, DevOps, and agile methodologies.
-- 👨‍💼 Currently working as a Site Reliability Engineer (SRE) at Banco do Brasil.
-- 🤔 Proficient in several frameworks and libraries:
-  - Data Science and Machine Learning: Pandas, Keras, Scikit-learn, TensorFlow, YOLO, CUDA.
-  - Web Development: Flask, FastAPI, Django.
-- 🧪 Also studying databases, tests, and DevOps practices:
-  - Relational: MySQL, PostgreSQL.
-  - Non-relational: MongoDB.
-  - Testing: Pytest.
-  - DevOps & Infra: Docker, Git, SRE practices.
+## What I work with
 
-- ✨ About me: I love discovering new technologies, knowing how everything works and why.
+- **Development:** Python, FastAPI, Flask, Pytest, SQL, REST APIs, microservices, AI agents (MCP, RAG)
+- **Data & AI:** PySpark, RAPIDS (cuDF), PostgreSQL, ETL, MLOps, NLP, computer vision
+- **DevOps & Observability:** Docker, Git, GitLab CI, GitHub Actions, Linux, OpenTelemetry, Prometheus, Grafana
 
-Feel free to explore my repositories and projects. Let's connect and collaborate!
+## Featured projects
 
+- [Ada](https://github.com/Peedrooo/Ada): undergraduate thesis (TCC) in Python
+- [Extracao_Contexto](https://github.com/Peedrooo/Extracao_Contexto): FastAPI pipeline for image context extraction (YOLOv5 + scene recognition)
+- [PokeTeamAPI](https://github.com/Peedrooo/PokeTeamAPI): Python API
+- [FocusGuard](https://github.com/Peedrooo/FocusGuard): Python application
+- [python-chat](https://github.com/Peedrooo/python-chat): chat over WebSockets
 
-## Professional Contact 📱
+## Certifications
 
-<p align="center">
-    <a href="https://github.com/Peedrooo">
-        <img width="100em" height="33em" src="https://img.shields.io/badge/github-%23100000.svg?&style=for-the-badge&logo=github&logoColor=white">
-    </a>
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-    <a href="mailto:pedrovitora.jesus@gmail.com">
-        <img width="100em" height="33em" src="https://img.shields.io/badge/gmail-D14836?&style=for-the-badge&logo=gmail&logoColor=white">
-    </a>
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-    <a href="https://www.linkedin.com/in/pedro-jesus-2709/">
-        <img width="125em" height="30em" src="https://img.shields.io/badge/linkedin-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-    </a>
+PCEP (OpenEDG Python Institute) · SRE Foundation, SRE Practitioner, Observability Foundation, ITIL V4 (PeopleCert) · Cybersecurity Fundamentals (IBSEC) · UX-PM (UXalliance)
 
-</p>
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/pedro-jesus-2709) · [E-mail](mailto:pedrovitora.jesus@gmail.com)
